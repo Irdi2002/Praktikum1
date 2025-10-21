@@ -1,0 +1,9 @@
+scrapy==2.11.1
+beautifulsoup4==4.12.3
+pymongo==4.6.1
+redis==5.0.1
+streamlit==1.29.0
+plotly==5.18.0
+altair==5.1.2
+pandas==2.1.4
+python-dotenv==1.0.0
